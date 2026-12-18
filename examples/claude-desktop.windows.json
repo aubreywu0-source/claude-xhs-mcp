@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "xiaohongshu": {
+      "command": "node",
+      "args": ["C:\\ABSOLUTE\\PATH\\claude-xhs-mcp\\dist\\src\\index.js"],
+      "env": {
+        "XHS_HEADLESS": "false",
+        "XHS_KEEP_OPEN": "true",
+        "XHS_MEDIA_DIR": "C:\\ABSOLUTE\\PATH\\claude-xhs-mcp\\media"
+      }
+    }
+  }
+}

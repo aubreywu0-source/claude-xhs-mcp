@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+media/*
+!media/.gitkeep
+*.log
+src/*.js
+src/*.js.map
+src/*.d.ts
+scripts/*.js
+scripts/*.js.map
+scripts/*.d.ts
+test/*.js
+test/*.js.map
+test/*.d.ts
+.DS_Store
